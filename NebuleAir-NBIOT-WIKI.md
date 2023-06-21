@@ -66,3 +66,29 @@ Le JSON prend ce format:
   ]
 }
 ```
+# Bytes communication
+
+La communication en bytes prends ce format:
+
+Headers:
+
+`
+Connection:close
+Signalnbiot:18
+Content-Length:36
+Content-Type:application/octet-stream
+Host:data.nebuleair.fr:80
+User-Agent:UBLOX-HttpClient V2.0^
+`
+
+Qf////8ALABMAD796P3o/ej///+A//////8A
+Raw Data type:
+[21-Jun-2023 13:01:55 Europe/Paris] string
+[21-Jun-2023 13:01:55 Europe/Paris] Hex Values:
+[21-Jun-2023 13:01:55 Europe/Paris] A :0
+[21-Jun-2023 13:01:55 Europe/Paris] B :15
+[21-Jun-2023 13:01:55 Europe/Paris] C :0
+
+
+
+
