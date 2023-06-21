@@ -8,48 +8,5 @@ En communication mobile il peut soit envoyer un JSON avec la data ou des bytes.
 
 Le JSON prend ce format:
 ```json
-{
-    "nebuleairid": "F44CF67CE5A4",
-    "software_version": "NebuleAir-V2-042023",
-    "sensordatavalues": [{
-        "value_type": "NPM_P0",
-        "value": "4.75"
-    }, {
-        "value_type": "NPM_P1",
-        "value": "8.35"
-    }, {
-        "value_type": "NPM_P2",
-        "value": "6.25"
-    }, {
-        "value_type": "NPM_N1",
-        "value": "69.50"
-    }, {
-        "value_type": "NPM_N10",
-        "value": "69.50"
-    }, {
-        "value_type": "NPM_N25",
-        "value": "69.50"
-    }, {
-        "value_type": "samples",
-        "value": "119559"
-    }, {
-        "value_type": "min_micro",
-        "value": "976"
-    }, {
-        "value_type": "max_micro",
-        "value": "443028"
-    }, {
-        "value_type": "interval",
-        "value": "120000"
-    }, {
-        "value_type": "signal_wifi",
-        "value": "-49"
-    }, {
-        "value_type": "signal_nbiot",
-        "value": "19"
-    }, {
-        "value_type": "rgpd",
-        "value": "0"
-    }]
-}
+{"software_version": "NebuleAir-V2-042023", "sensordatavalues":[{"value_type":"NPM_P0","value":"5.05"},{"value_type":"NPM_P1","value":"9.55"},{"value_type":"NPM_P2","value":"6.00"},{"value_type":"NPM_N1","value":"74.50"},{"value_type":"NPM_N10","value":"75.50"},{"value_type":"NPM_N25","value":"75.00"},{"value_type":"samples","value":"119559"},{"value_type":"min_micro","value":"976"},{"value_type":"max_micro","value":"443028"},{"value_type":"interval","value":"120000"},{"value_type":"signal_wifi","value":"-45"},{"value_type":"signal_nbiot","value":"19"},{"value_type":"rgpd","value":"0"}]}
 ```
