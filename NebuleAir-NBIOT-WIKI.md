@@ -7,7 +7,7 @@ En communication mobile il peut soit envoyer un JSON avec la data ou des bytes.
 # JSON communication
 
 Le JSON prend ce format:
-`{
+```{
     "nebuleairid": "F44CF67CE5A4",
     "software_version": "NebuleAir-V2-042023",
     "sensordatavalues": [{
@@ -50,4 +50,4 @@ Le JSON prend ce format:
         "value_type": "rgpd",
         "value": "0"
     }]
-}`
+}```
